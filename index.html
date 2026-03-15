@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie Delight - Order Delicious Food Online</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="logo.png" alt="Foodie Delight Logo">
+                <h1>Foodie Delight</h1>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                    <li><a href="#" id="cartLink">Cart <span class="cart-count">0</span></a></li>
+                    <li><a href="login.html">Login/Register</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Delicious Food Delivered to Your Doorstep</h1>
+                <p>Order from our wide selection of mouth-watering dishes prepared by top chefs</p>
+                <a href="menu.html" class="btn-primary">Order Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories">
+        <div class="container">
+            <h2>Popular Categories</h2>
+            <div class="category-grid">
+                <div class="category-card">
+                    <img src="https://global-uploads.webflow.com/5fe33d036237252135e3e74d/6286187c6ebcbd5f83acf661_South%20Indian%20Breakfast%20Receipes%20by%20Cult.fit.jpg"
+                        alt="Pizza">
+                    <h3>South indian breakest </h3>
+                </div>
+                <div class="category-card">
+                    <img src="https://kj1bcdn.b-cdn.net/media/52584/indian-thali-1.jpg?width=1200" alt="Pizza">
+                    <h3>Meals & Thali</h3>
+                </div>
+                <div class="category-card">
+                    <img src="https://png.pngtree.com/background/20230516/original/pngtree-lot-of-chinese-food-on-a-table-filled-with-chopsticks-picture-image_2612447.jpg"
+                        alt="Burgers">
+                    <h3>Starters</h3>
+                </div>
+                <div class="category-card">
+                    <img src="https://images5.alphacoders.com/929/thumb-1920-929456.jpg" alt="Sandwiches">
+                    <h3>Pizza</h3>
+                </div>
+                <div class="category-card">
+                    <img src="https://i.pinimg.com/originals/c9/4a/ff/c94affe6bcb9fbf7d3508ba98977a1d1.jpg"
+                        alt="Sandwiches">
+                    <h3>Burger</h3>
+                </div>
+                <div class="category-card">
+                    <img src="https://images2.alphacoders.com/129/thumb-1920-1294747.jpg" alt="Sandwiches">
+                    <h3>Sandwiches</h3>
+                </div>
+                <div class="category-card">
+                    <img src="https://thumbs.dreamstime.com/b/hot-dog-fries-closeup-french-white-plate-66848454.jpg">
+                    <h3>Fries</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Items Section 
+    <section class="featured">
+        <div class="container">
+            <h2>Featured Items</h2>
+            <div class="food-grid" id="featuredFoods">
+                <!-- Featured items will be loaded here by JavaScript 
+            </div>
+        </div>
+    </section--->
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h2>Your Cart</h2>
+                <span class="close-btn" id="closeCart">&times;</span>
+            </div>
+            <div class="cart-body">
+                <div id="cartItems">
+                    <!-- Cart items will be loaded here -->
+                    <p class="empty-cart-message">Your cart is empty</p>
+                </div>
+                <div class="cart-footer">
+
+                    <label>Customer Name:</label>
+                    <input type="text" id="customerName" placeholder="Enter customer name">
+
+                    <div class="cart-total">
+                        <h3>Total: ₹<span id="cartTotal">0.00</span></h3>
+                    </div>
+
+                    <button class="btn-primary checkout-btn" id="checkoutBtn">Checkout</button>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Foodie Delight</h3>
+                    <p>Delivering delicious food with love since 1999</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="feedback.html">Feedback</a></li>
+                        <li><a href="login.html">Login/Register</a></li>
+
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Eat street vijayawada andhra pradesh, India</p>
+                    <p><i class="fas fa-phone"></i> +91 9160856076</p>
+                    <p><i class="fas fa-envelope"></i> helpmail@foodiedelight.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Foodie Delight. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

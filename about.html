@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Foodie Delight</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="logo.png" alt="Foodie Delight Logo">
+                <h1>Foodie Delight</h1>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                    <li><a href="#" id="cartLink">Cart <span class="cart-count">0</span></a></li>
+                    <li><a href="login.html">Login/Register</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="about-page">
+        <div class="container">
+            <div class="about-header">
+                <h1>About Foodie Delight</h1>
+                <h4>Learn more about our story and mission</h4>
+            </div>
+
+            <div class="about-content">
+                <h2 style= "text-align: center;">Our Storys</h2>
+                <p style="text-align: center;">Founded in 2025, Foodie Delight began with a simple mission: to deliver delicious, high-quality food
+                    to our customers' doorsteps. What started as a small kitchen operation has grown into a beloved
+                    local favorite, known for our innovative recipes and exceptional service.Foodie Delight was started
+                    with a simple idea to serve fresh, tasty, and hygienic food that feels like home. What began as a
+                    small passion for cooking has grown into a trusted food destination loved by many food enthusiasts.
+                </p>
+                <div>
+            <img src="4c049c80-b6ba-4998-931f-17db0fc10ad4.png" style="width:708px; display:block; margin:auto;">
+                </div>
+                   <h2 style= "text-align: center;">Our Mission</h2>
+                <p style= "text-align: center;">We believe that great food brings people together. Our mission is to create memorable dining
+                    experiences by using the freshest ingredients, crafting unique flavors, and providing outstanding
+                    customer service. Every dish we prepare is made with passion and care.is to deliver high-quality
+                    food that satisfies every craving. We aim to combine traditional recipes with modern tastes while
+                    maintaining affordability, consistency, and excellent customer service.</p>
+
+                <h2 style= "text-align: center;">Quality Ingredients</h2>
+                <p style= "text-align: center;">We source our ingredients from local farmers and suppliers who share our commitment to quality and
+                    sustainability. From farm-fresh vegetables to premium meats, we ensure that every component of our
+                    dishes meets our high standards.We believe great food starts with great ingredients. Foodie Delight
+                    uses only fresh vegetables, premium spices, and carefully sourced ingredients to ensure every dish
+                    is healthy, flavorful, and safe.</p>
+
+                <h2 style= "text-align: center;">Our Chefs</h2>
+                <p style= "text-align: center;">Our talented team of chefs brings years of experience and creativity to the kitchen. Each chef
+                    specializes in different cuisines, allowing us to offer a diverse menu that caters to all tastes and
+                    preferences.Our chefs are skilled professionals with a deep love for cooking. They bring creativity,
+                    experience, and dedication to every dish, ensuring rich taste, perfect presentation, and
+                    unforgettable flavors.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h2>Your Cart</h2>
+                <span class="close-btn" id="closeCart">&times;</span>
+            </div>
+            <div class="cart-body">
+                <div id="cartItems">
+                    <!-- Cart items will be loaded here -->
+                    <p class="empty-cart-message">Your cart is empty</p>
+                </div>
+                <div class="cart-footer">
+                    <div class="cart-total">
+                        <h3>Total: $<span id="cartTotal">0.00</span></h3>
+                    </div>
+                    <button class="btn-primary checkout-btn" id="checkoutBtn">Checkout</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Foodie Delight</h3>
+                    <p>Delivering delicious food with love since 1999</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="feedback.html">Feedback</a></li>
+                        <li><a href="login.html">Login/Register</a></li>
+
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Eat street vijayawada andhra pradesh, India</p>
+                    <p><i class="fas fa-phone"></i> +91 9160856076</p>
+                    <p><i class="fas fa-envelope"></i> helpmail@foodiedelight.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Foodie Delight. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

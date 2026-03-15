@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login & Registration</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+        }
+
+        .container {
+            width: 800px;
+            margin: 10px auto;
+
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            font-family: cursive;
+        }
+
+        .form {
+            display: none;
+        }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            background: green;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+        .link {
+            color: blue;
+            cursor: pointer;
+        }
+    </style>
+
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="logo.png" alt="Foodie Delight Logo">
+                <h1>Foodie Delight</h1>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                    <li><a href="#" id="cartLink">Cart <span class="cart-count">0</span></a></li>
+                    <li><a href="login.html" class="active">Login</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+
+        <!-- LOGIN FORM -->
+        <div id="loginForm" class="form" style="display:block;">
+            <h2>Login</h2>
+            <input type="text" id="loginMobile" placeholder="Enter Mobile Number">
+            <input type="password" id="loginPass" placeholder="Enter Password">
+            <button onclick="login()">Login</button>
+            <p>New User? <span class="link" onclick="showRegister()">Register here</span></p>
+        </div>
+
+        <!-- REGISTER FORM -->
+        <div id="registerForm" class="form">
+            <h2>User Registration</h2>
+            <input type="text" id="regName" placeholder="Customer Name">
+            <input type="text" id="regMobile" placeholder="Mobile Number">
+            <input type="password" id="regPass" placeholder="Password">
+            <input type="password" id="regRePass" placeholder="Re-enter Password">
+            <button onclick="register()">Register</button>
+            <p>Already registered? <span class="link" onclick="showLogin()">Login here</span></p>
+
+        </div>
+
+    </div>
+
+    <script>
+        function showRegister() {
+            document.getElementById("loginForm").style.display = "none";
+            document.getElementById("registerForm").style.display = "block";
+        }
+
+        function showLogin() {
+            document.getElementById("registerForm").style.display = "none";
+            document.getElementById("loginForm").style.display = "block";
+        }
+        function register() {
+
+            let name = document.getElementById("regName").value;
+            let mobile = document.getElementById("regMobile").value;
+            let pass = document.getElementById("regPass").value;
+            let repass = document.getElementById("regRePass").value;
+
+            if (name == "" || mobile == "" || pass == "" || repass == "") {
+                alert("Please fill all fields");
+                return;
+            }
+
+            if (pass !== repass) {
+                alert("Passwords do not match");
+                return;
+            }
+
+            localStorage.setItem("mobile", mobile);
+            localStorage.setItem("password", pass);
+            localStorage.setItem("username", name);
+
+            alert("Registration Successful!");
+
+            showLogin();
+
+        }
+        function login() {
+
+            let mobile = document.getElementById("loginMobile").value;
+            let pass = document.getElementById("loginPass").value;
+
+            let storedMobile = localStorage.getItem("mobile");
+            let storedPass = localStorage.getItem("password");
+            let storedName = localStorage.getItem("username");
+
+            if (mobile === storedMobile && pass === storedPass) {
+
+                alert("Login Successful!");
+
+                localStorage.setItem("loggedIn", "true");
+                localStorage.setItem("customerName", storedName);
+
+                window.location.href = "menu.html";
+
+            } else {
+
+                alert("Invalid Mobile Number or Password");
+
+            }
+
+        }
+    </script>
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Foodie Delight</h3>
+                    <p>Delivering delicious food with love since 1999</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="feedback.html">Feedback</a></li>
+                        <li><a href="login.html">Login/Register</a></li>
+
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Eat street vijayawada andhra pradesh, India</p>
+                    <p><i class="fas fa-phone"></i> +91 9160856076</p>
+                    <p><i class="fas fa-envelope"></i> helpmail@foodiedelight.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Foodie Delight. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
